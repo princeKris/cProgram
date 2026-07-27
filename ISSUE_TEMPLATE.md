@@ -6,7 +6,7 @@ Describe the mistake, missing topic, new program request, or documentation impro
 
 ## Folder or file
 
-Example: `01_basics/02_variables_and_datatypes.c`
+Example: `01_basics/09_variables_and_datatypes.c`
 
 ## Suggested change
 
